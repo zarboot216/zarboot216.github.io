@@ -1,0 +1,5 @@
+# Google AdMob
+google.com, pub-6510299083474652, DIRECT, f08c47fec0942fa0
+# Unity Ads (organization 9072506184058)
+unity.com, 9072506184058, DIRECT, 96cabb5fbdde37a7
+unity3d.com, 9072506184058, DIRECT, 96cabb5fbdde37a7
